@@ -12,7 +12,7 @@ Simulación de un parqueadero de 30 celdas con tres componentes que se comunican
 |---|---|
 | [[Arquitectura]] | Cómo se conectan los componentes y en qué PC corre cada uno |
 | [[Protocolo]] | Formato de los mensajes y reglas de entrada y salida |
-| [[Receptor DLL\|Receptor-DLL]] | Servidor de sockets, hilo, cola y funciones exportadas |
+| [[Receptor DLL\|Receptor‐DLL]] | Servidor de sockets, hilo, cola y funciones exportadas |
 | [[Generador]] | Clases del generador y su ciclo de envío |
 | [[Visualizador]] | Interfaz en Python y uso de la DLL con ctypes |
 | [[Pruebas]] | Cómo se probó cada parte y el sistema completo |
